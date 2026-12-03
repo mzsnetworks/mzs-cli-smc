@@ -16,11 +16,11 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 |---|--------|--------|-----------------------|-------------|------------|
 | 1 | ENO | Contrarian | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | no | PUBLISHED · `capacity-is-a-procurement-calendar` |
 | 2 | ENO | Observation | Your DR site is a staffing problem. Who drives there, who holds the badge, who is on shift at 3am on a holiday | no | PUBLISHED · `dr-is-a-staffing-plan` |
-| 3 | ENO | Reframe | Inside one enterprise, departments behave like tenants with no contract. Multi-tenancy is governance, not VRFs | no | SHIP · `departments-are-tenants` |
+| 3 | ENO | Reframe | Inside one enterprise, departments behave like tenants with no contract. Multi-tenancy is governance, not VRFs | no | PUBLISHED · `departments-are-tenants` |
 | 4 | ENO | How-to | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | no | PUBLISHED · `decommissioning-is-a-project` |
 | 5 | ENO | Observation | At a site with no local IT, every design decision is a truck-roll decision priced in days | no | PUBLISHED · `truck-roll-priced-in-days` |
 | 6 | ENO | Question | Does your WAN SLA measure the circuit, or the path your traffic actually takes? | no | — |
-| 7 | ENO | Observation | Power and cooling are network constraints that never appear on the network diagram | no | SHIP · `not-on-the-diagram` |
+| 7 | ENO | Observation | Power and cooling are network constraints that never appear on the network diagram | no | PUBLISHED · `not-on-the-diagram` |
 | 8 | ENO | Listicle | 5 questions before adding a site: who supports it, what the lead times are, how it fails, what it costs monthly, who notices first | no | RETIRED 2027-01 plan (2026-12-02) — overlaps `branch-build-two-days` (Oct 11) |
 | 9 | NA | Reframe | Automation ROI is measured in avoided change windows, not hours saved. Finance understands windows | no | — |
 | 10 | NA | Contrarian | Standardize before you automate. Automating six snowflakes gives you six scripts and no standard | no | RETIRED 2027-01 plan (2026-12-02) — same thesis as `standardize-before-automate` (Jul 22) |
@@ -33,7 +33,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 17 | BE | Story | The site that was "temporary" for nine years, and what it cost to make permanent | no | — |
 | 18 | BE | Prediction | Cyber-insurance questionnaires will set network documentation standards before any regulator does — the questions are already getting specific | no | — |
 | 19 | BE | Story | The migration we stopped halfway, and why that was the right call | no | — |
-| 20 | BE | Question | What in your environment would you not buy again — and what is the plan for it? | no | SHIP · `would-not-buy-again` |
+| 20 | BE | Question | What in your environment would you not buy again — and what is the plan for it? | no | PUBLISHED · `would-not-buy-again` |
 | 21 | ES | Reframe | Your ticket system is a data set. What your categories reveal about your network is usually unflattering | no | PUBLISHED · `your-tickets-are-data` |
 | 22 | ES | Contrarian | An alert with no name attached is not monitoring. It is noise with a timestamp | no | — |
 | 23 | ES | Observation | The report nobody reads describes a process that does not exist | no | — |

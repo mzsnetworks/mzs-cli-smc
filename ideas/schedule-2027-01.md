@@ -14,9 +14,9 @@ Planned 2026-12-02. Stat-gated ideas are skipped by default. Story-type ideas ar
 
 | Date | Day | Idea | Source | Status |
 |------|-----|------|--------|--------|
-| Jan 5 | Tue | The maintenance window is disappearing — a 24/7 estate has no quiet hour, so the question became how to change while people are watching | ideas-2026-10-18 #2 | SHIP · `no-quiet-hour` |
-| Jan 7 | Thu | Sizing a broadcast domain in an estate you inherited: count the hosts you have, not the ones the VLAN was drawn for | ideas-2026-10-18 #3 | SHIP · `count-the-hosts-you-have` |
-| Jan 9 | Sat | The QoS trust boundary is a political boundary — you are trusting DSCP markings set by devices you do not administer | ideas-2026-10-18 #5 | SHIP · `the-trust-boundary` |
+| Jan 5 | Tue | The maintenance window is disappearing — a 24/7 estate has no quiet hour, so the question became how to change while people are watching | ideas-2026-10-18 #2 | DONE · `no-quiet-hour` |
+| Jan 7 | Thu | Sizing a broadcast domain in an estate you inherited: count the hosts you have, not the ones the VLAN was drawn for | ideas-2026-10-18 #3 | DONE · `count-the-hosts-you-have` |
+| Jan 9 | Sat | The QoS trust boundary is a political boundary — you are trusting DSCP markings set by devices you do not administer | ideas-2026-10-18 #5 | DONE · `the-trust-boundary` |
 | Jan 12 | Tue | Two engineers, same evidence, opposite conclusions — how do you settle that without seniority deciding? | ideas-2026-10-18 #33 | — |
 | Jan 14 | Thu | A monitoring threshold is a decision about who gets woken up — a staffing policy written in YAML | ideas-2026-10-18 #23 | — |
 | Jan 16 | Sat | Finding the dependency with no owner before cutover: take it away in a test and see who complains | ideas-2026-10-18 #19 | — |
@@ -33,9 +33,9 @@ Planned 2026-12-02. Stat-gated ideas are skipped by default. Story-type ideas ar
 
 | Date | Day | Idea | Source | Status |
 |------|-----|------|--------|--------|
-| Jan 6 | Wed | Inside one enterprise, departments behave like tenants with no contract — multi-tenancy is governance, not VRFs | ideas-2026-10-18-business #3 | SHIP · `departments-are-tenants` |
-| Jan 8 | Fri | Power and cooling are network constraints that never appear on the network diagram | ideas-2026-10-18-business #7 | SHIP · `not-on-the-diagram` |
-| Jan 10 | Sun | What in your environment would you not buy again — and what is the plan for it? | ideas-2026-10-18-business #20 | SHIP · `would-not-buy-again` |
+| Jan 6 | Wed | Inside one enterprise, departments behave like tenants with no contract — multi-tenancy is governance, not VRFs | ideas-2026-10-18-business #3 | DONE · `departments-are-tenants` |
+| Jan 8 | Fri | Power and cooling are network constraints that never appear on the network diagram | ideas-2026-10-18-business #7 | DONE · `not-on-the-diagram` |
+| Jan 10 | Sun | What in your environment would you not buy again — and what is the plan for it? | ideas-2026-10-18-business #20 | DONE · `would-not-buy-again` |
 | Jan 13 | Wed | Cyber-insurance questionnaires will set network documentation standards before any regulator does | ideas-2026-10-18-business #18 | — |
 | Jan 15 | Fri | What a new engineer breaks in week one tells you what your guardrails actually are | ideas-2026-10-18-business #27 | — |
 | Jan 17 | Sun | We stopped saying "best effort," and what we commit to instead | ideas-2026-10-18-business #33 | — |
