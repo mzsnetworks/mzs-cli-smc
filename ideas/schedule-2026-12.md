@@ -17,9 +17,9 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 | Dec 1 | Tue | What's the oldest device still in your production path — and why is it still there? | ideas-2026-07-08 #15 | DONE · `why-is-it-still-there` |
 | Dec 3 | Thu | 5 things you automated that you should have deleted instead — toil you enshrined | ideas-2026-07-08 #8 | DONE · `toil-you-enshrined` |
 | Dec 5 | Sat | Every AIOps tool promises to cut alert noise. The noise was never the problem — the missing runbook was | ideas-2026-07-08 #18 | DONE · `the-missing-runbook` |
-| Dec 8 | Tue | The ISSU that refused to upgrade — hidden operational state, not the documented procedure, killed it | ideas-2026-07-08 #2 | SHIP · `what-the-device-remembers` |
-| Dec 10 | Thu | The script that worked because it ran as you — credentials are the part nobody designs, and the part that breaks on handover | ideas-2026-10-18 #14 | SHIP · `it-ran-as-you` |
-| Dec 12 | Sat | Dashboards expire — nobody owns the panel that has been wrong for a year, and everybody has stopped reading it | ideas-2026-10-18 #24 | SHIP · `dashboards-expire` |
+| Dec 8 | Tue | The ISSU that refused to upgrade — hidden operational state, not the documented procedure, killed it | ideas-2026-07-08 #2 | DONE · `what-the-device-remembers` |
+| Dec 10 | Thu | The script that worked because it ran as you — credentials are the part nobody designs, and the part that breaks on handover | ideas-2026-10-18 #14 | DONE · `it-ran-as-you` |
+| Dec 12 | Sat | Dashboards expire — nobody owns the panel that has been wrong for a year, and everybody has stopped reading it | ideas-2026-10-18 #24 | DONE · `dashboards-expire` |
 | Dec 15 | Tue | The "random slowness" that was unicast flooding — a MAC aging timer shorter than the ARP cache, and a switch flooding every unknown destination | ideas-2026-10-18 #4 | — |
 | Dec 17 | Thu | AI copilots are fastest at being confidently wrong. The senior skill is now *disagreeing* with the model | ideas-2026-07-08 #10 | — |
 | Dec 19 | Sat | A rollback plan that crosses an irreversible step is not a rollback plan | ideas-2026-10-18 #18 | — |
@@ -35,7 +35,7 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 |------|-----|------|--------|--------|
 | Dec 2 | Wed | The support case that gets solved on the first touch: topology, timestamps, captures from both sides, what changed, what you already ruled out | ideas-2026-08-09 #4 | DONE · `first-touch` |
 | Dec 4 | Fri | Your most valuable asset isn't the config. It's the reason behind the config — and it lives in one person's head | ideas-2026-07-11 #8 | DONE · `the-reason-behind-it` |
-| Dec 6 | Sun | Technical debt has an interest rate, and it is paid in change windows | ideas-2026-10-18-business #16 | SHIP · `paid-in-change-windows` |
+| Dec 6 | Sun | Technical debt has an interest rate, and it is paid in change windows | ideas-2026-10-18-business #16 | PARTIAL · `paid-in-change-windows` (FB + X scheduled; LI + IG pending) |
 | Dec 9 | Wed | Your DR site is a staffing problem — who drives there, who holds the badge, who is on shift at 3am on a holiday | ideas-2026-10-18-business #2 | — |
 | Dec 11 | Fri | What would you automate first if you actually trusted your data? Every automation conversation is secretly a data-quality conversation | ideas-2026-07-16 #7 | — |
 | Dec 13 | Sun | Every emergency change is a planned change somebody deferred | ideas-2026-10-18-business #31 | — |
