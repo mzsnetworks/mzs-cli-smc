@@ -54,10 +54,10 @@ All four are written and SHIP in `marketing/INDEX.md`. `we-hand-it-back` has its
 
 | Date | Day | Idea | Source | Status |
 |------|-----|------|--------|--------|
-| Jan 4 | Mon | We hand it back — handover as a design constraint | batch 2 #11 (held from Dec 21) | SHIP · `we-hand-it-back` |
-| Jan 11 | Mon | The automation you inherited — decide what to keep before building anything | batch 3 | SHIP · `the-automation-you-inherited` |
-| Jan 18 | Mon | Drift is a rate, not a snapshot | batch 3 | SHIP · `drift-is-a-rate-not-a-snapshot` |
-| Jan 25 | Mon | A dry run is not a test | batch 3 | SHIP · `a-dry-run-is-not-a-test` |
+| Jan 4 | Mon | We hand it back — handover as a design constraint | batch 2 #11 (held from Dec 21) | DONE · `we-hand-it-back` |
+| Jan 11 | Mon | The automation you inherited — decide what to keep before building anything | batch 3 | DONE · `the-automation-you-inherited` |
+| Jan 18 | Mon | Drift is a rate, not a snapshot | batch 3 | DONE · `drift-is-a-rate-not-a-snapshot` |
+| Jan 25 | Mon | A dry run is not a test | batch 3 | DONE · `a-dry-run-is-not-a-test` |
 
 ## Screened out
 
