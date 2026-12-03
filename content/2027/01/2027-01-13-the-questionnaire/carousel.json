@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "The questionnaire is\nthe new standard.",
+   "body": "Not regulation. A *signature*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "A few renewals ago",
+   "body": "A handful of\nyes-or-no\n*questions*.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "What it asks now",
+   "steps": [
+    "How many devices are past end of support?",
+    "Does admin access require *MFA everywhere*?",
+    "Are backups isolated, and how long is a restore?"
+   ]
+  },
+  {
+   "type": "body",
+   "title": "Network questions",
+   "body": "Forwarded to the network team\nby finance or legal —\nwith a short *deadline*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Easy to write",
+   "body": "\"Yes, MFA everywhere.\"\nHard to *prove*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Where it fails",
+   "body": "The console. The old switch\nwith local accounts.\nThe *vendor* login.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Why it sets the standard",
+   "body": "Every year. A signature.\nMoney *attached*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Stop treating it as a form",
+   "body": "Keep the evidence behind\neach answer in *one place*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Update it",
+   "body": "When the network changes —\nnot when the renewal\n*arrives*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Who signs\nyour questionnaire?",
+   "body": "And what evidence are\nthey relying on?\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

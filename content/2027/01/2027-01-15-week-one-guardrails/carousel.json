@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "What a new engineer breaks\nin week one",
+   "body": "tells you what your guardrails\n*actually* are.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Experienced staff",
+   "body": "Know where the edges are.\nSo they never *hit* them.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "What they know",
+   "steps": [
+    "Which switch can't be rebooted.",
+    "Which VLAN is shared with the building systems.",
+    "Which change goes past a *specific person* first."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "None of it is enforced",
+   "body": "It's *remembered*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "A new engineer",
+   "body": "Doesn't have the memory —\nan accurate *test* of\nwhat's enforced.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The uncomfortable result",
+   "body": "Access by role, not risk.\nProtection = a colleague\nwho happens to *notice*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The response",
+   "body": "Not restricting new engineers.\nTreating what they trip over\nas a *defect*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Record near misses",
+   "body": "First month. No blame.\nEach one is a guardrail\nin someone's *head*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Then enforce",
+   "body": "An approval. A permission boundary.\nA warning in the tool.\nA check in the *pipeline*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "What did your last\nnew engineer almost break?",
+   "body": "The safe path should be\nthe *default*.\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

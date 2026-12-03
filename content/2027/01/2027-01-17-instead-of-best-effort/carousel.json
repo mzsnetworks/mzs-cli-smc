@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "\"Best effort\"",
+   "body": "commits to *nothing*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What it means",
+   "body": "We'll try, as long as we judge\nreasonable — and you won't\nbe told when that *changes*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The real problem",
+   "body": "Not that it's low.\nThat it's *unmeasurable*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "So nobody can plan",
+   "body": "Send people home?\nAn hour or two days?\nNo way to *know*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Commit smaller",
+   "body": "Not \"we'll do our best.\"\nWhat will happen,\nand *by when*.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "Specific commitments",
+   "steps": [
+    "Acknowledgement within a set time.",
+    "Updates on a fixed cadence — even \"no change.\"",
+    "A *named owner*, and a vendor-escalation deadline."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "And the exclusions",
+   "body": "What explicitly\n*won't* happen.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "None promise a fix time",
+   "body": "All can be met, measured\nand *planned around*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Less exposure, not more",
+   "body": "After an incident: was the\ncommitment *met*?",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "What does \"best effort\"\nmean in your agreements?",
+   "body": "Commit to something\nyou can *measure*.\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

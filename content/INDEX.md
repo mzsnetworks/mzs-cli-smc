@@ -4,6 +4,12 @@ Every idea, newest first. The **slug** is how you reference a post ("make a caro
 
 | Date | Slug | Title / Thesis | Renders | Visual | Status |
 |------|------|----------------|---------|--------|--------|
+| 2027-01-17 | `instead-of-best-effort` | 'Best effort' is unmeasurable, so nobody can plan around it; commit to smaller, specific things that can be met and measured | LI · FB · IG · X | carousel (10 png) + hero (16:9) | SHIP |
+| 2027-01-16 | `who-complains` | Find the unlisted dependency before cutover by removing the old path in a reversible, announced test and logging what breaks | LI · IG | hero (16:9 + 4:5) | SHIP |
+| 2027-01-15 | `week-one-guardrails` | A new engineer's first weeks test what the environment enforces versus what veterans merely remember; treat near misses as defects | LI · FB · IG · X | carousel (10 png) + hero (16:9) | SHIP |
+| 2027-01-14 | `threshold-is-a-staffing-policy` | Every paging threshold decides who gets woken; review threshold changes as the staffing changes they are | LI · IG | hero (16:9 + 4:5) | SHIP |
+| 2027-01-13 | `the-questionnaire` | Cyber-insurance questionnaires are becoming the de facto network documentation standard because someone signs them every year | LI · FB · IG · X | carousel (10 png) + hero (16:9) | SHIP |
+| 2027-01-12 | `same-evidence-two-answers` | Settle technical disagreements on what distinguishes the hypotheses, agreed in advance, not on seniority | LI · IG | hero (16:9 + 4:5) | SHIP |
 | 2027-01-10 | `would-not-buy-again` | Every estate has a system nobody would buy again and no plan for it; regret accumulates through renewals that each looked cheaper than leaving | LI · FB · IG · X | carousel (10 png) + hero (16:9) | PUBLISHED (sched Jan 10 4pm EST · Business — all four on MZS) |
 | 2027-01-09 | `the-trust-boundary` | Where the network starts trusting DSCP decides whose idea of priority it accepts; trust boundaries drift outward one exception at a time | LI · IG | hero (16:9 + 4:5) | PUBLISHED (sched Jan 9 4pm EST · LI personal + IG) |
 | 2027-01-08 | `not-on-the-diagram` | Power and cooling decide more outages than routing designs and never appear on the network diagram | LI · FB · IG · X | carousel (10 png) + hero (16:9) | PUBLISHED (sched Jan 8 4pm EST · Business — all four on MZS) |

@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796270351785-0.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: two identical empty chairs facing each other across a small dark table, a single network trace printout lying between them face down, a lamp lighting the table evenly so neither side is favored. Exactly one red element in the image: a small red marker pen lying on the table beside the printout, nothing else red. No writing visible anywhere. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "LinkedIn (16:9).",
+   "qa": "Approved first roll. Two identical empty chairs either side of an evenly lit table with one printout between them: same evidence, neither side favored. The printout carries tiny unreadable trace lines, accepted; the red pen is the only red."
+  },
+  {
+   "file": "hero-02-ig.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796270351788-1.jpg",
+   "aspect": "4:5",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: two identical empty chairs facing each other across a small dark table, a single network trace printout lying between them face down, a lamp lighting the table evenly so neither side is favored. Exactly one red element in the image: a small red marker pen lying on the table beside the printout, nothing else red. No writing visible anywhere. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Instagram (4:5).",
+   "qa": "Approved first roll. Same composition in portrait."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796270351800-4.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a single network patch cable deliberately unplugged and held just above its port in a dark rack, while faint cream threads of light trail away from the empty port into the darkness toward unseen distant places, as if revealing hidden connections the moment it was removed. Exactly one red element in the image: one small red light beside the empty port, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "LinkedIn (16:9).",
+   "qa": "Approved first roll. A cable pulled from its port with threads of light running from the empty port to unseen places: removing it reveals the hidden dependencies."
+  },
+  {
+   "file": "hero-02-ig.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796270351803-5.jpg",
+   "aspect": "4:5",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a single network patch cable deliberately unplugged and held just above its port in a dark rack, while faint cream threads of light trail away from the empty port into the darkness toward unseen distant places, as if revealing hidden connections the moment it was removed. Exactly one red element in the image: one small red light beside the empty port, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Instagram (4:5).",
+   "qa": "Approved first roll. Close-up of the same idea; single red light beside the port."
+  }
+ ]
+}

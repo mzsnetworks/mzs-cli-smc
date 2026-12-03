@@ -1,0 +1,13 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796270391054-0.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a dark service desk at night with a single service bell on the counter rendered in soft cream, not brass, not gold and nobody behind it, a dim corridor beyond, and a wall clock without numbers or hands visible in shadow. Exactly one red element in the image: one small red light on a phone at the empty desk, nothing else red. No text, no signs, no numerals. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Facebook + X (16:9). LinkedIn and Instagram take the full 10-slide carousel.",
+   "qa": "Approved second roll. An empty service desk with a bell and a waiting phone: someone will get to it, eventually. Roll 1 rejected: the bell rendered brass, off palette. This roll has two or three tiny red lights confined to the one phone, accepted as a single accent; a third roll was attempted but the generator returned 'Error in workflow'."
+  }
+ ]
+}
