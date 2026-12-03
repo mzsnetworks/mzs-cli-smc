@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796264732806-2.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a server rack running quietly at night in an empty data center aisle, a single physical key still left in the rack door's lock, a small red tag hanging from its key ring, no person anywhere in the frame. Exactly one red element in the image: the small tag on the key ring, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "LinkedIn personal (16:9).",
+   "qa": "Approved first roll. A key left in a running rack's lock with nobody in frame carries 'the automation runs on one person's key'. Red tag is the only red."
+  },
+  {
+   "file": "hero-02-ig.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796264732812-3.jpg",
+   "aspect": "4:5",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a server rack running quietly at night in an empty data center aisle, a single physical key still left in the rack door's lock, a small red tag hanging from its key ring, no person anywhere in the frame. Exactly one red element in the image: the small tag on the key ring, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Instagram (4:5).",
+   "qa": "Approved first roll. Same concept, closer on the key and red tag."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796264781623-1.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a dark network operations room with a large video wall of screens, the screens glowing only dimly with muted abstract cream gradients so deep dark navy still dominates the frame, except exactly one screen that is dull grey and covered in dust, as if nobody has looked at it in a year; the desks in front are empty. Absolutely no charts, no graphs, no waveforms, no numbers on any screen. Exactly one red element in the image: one small red tab stuck to the corner of the dusty screen, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition. Only one dull dusty screen in the whole wall; every other screen is dimly lit.",
+   "generated": "2026-12-02",
+   "usage": "LinkedIn personal (16:9).",
+   "qa": "Approved second roll. One dusty dead screen centred in a dim wall, red tab on it, empty consoles. Roll 1 rejected: screens so bright cream overtook navy, and a second grey screen at the left edge muddied 'one panel nobody reads'."
+  },
+  {
+   "file": "hero-02-ig.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796264732829-5.jpg",
+   "aspect": "4:5",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a dark network operations room with a large video wall of screens, every screen glowing softly with abstract smooth cream gradients except one screen that is dull grey and covered in dust, as if nobody has looked at it in a year; the desks in front are empty. Absolutely no charts, no graphs, no waveforms, no numbers on any screen. Exactly one red element in the image: one small red tab stuck to the corner of the dusty screen, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Instagram (4:5).",
+   "qa": "Approved first roll. Single dusty screen with red tab in a lit wall, empty chairs; abstract gradients only, no charts."
+  }
+ ]
+}

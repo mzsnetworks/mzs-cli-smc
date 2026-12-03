@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796264781619-0.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a modular chassis network switch in a dark rack, its two supervisor modules glowing calm and steady in cream, while behind the chassis faint translucent ghost layers of the same device are stacked like sediment, the residue of earlier attempts that never finished. Exactly one red element in the entire image: a single small red indicator light on the front chassis, only one, nothing else red, no second red light anywhere. The translucent ghost layers sit directly behind the same chassis, faded copies of it, not separate devices stacked above. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "LinkedIn personal (16:9).",
+   "qa": "Approved second roll. Faded copies of the chassis stacked behind it carry 'the state underneath the running system'; one red light only. Roll 1 rejected: two red indicator lights, and the ghost layers read as separate devices stacked above rather than the same device's history."
+  },
+  {
+   "file": "hero-02-ig.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796264732800-1.jpg",
+   "aspect": "4:5",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a modular chassis network switch in a dark rack, its two supervisor modules glowing calm and steady in cream, while behind the chassis faint translucent ghost layers of the same device are stacked like sediment, the residue of earlier attempts that never finished. Exactly one red element in the image: one small red indicator light on the chassis, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Instagram (4:5).",
+   "qa": "Approved first roll. Translucent copy of the chassis behind the live one; single red light."
+  }
+ ]
+}

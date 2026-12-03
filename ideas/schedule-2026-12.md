@@ -17,15 +17,17 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 | Dec 1 | Tue | What's the oldest device still in your production path — and why is it still there? | ideas-2026-07-08 #15 | DONE · `why-is-it-still-there` |
 | Dec 3 | Thu | 5 things you automated that you should have deleted instead — toil you enshrined | ideas-2026-07-08 #8 | DONE · `toil-you-enshrined` |
 | Dec 5 | Sat | Every AIOps tool promises to cut alert noise. The noise was never the problem — the missing runbook was | ideas-2026-07-08 #18 | DONE · `the-missing-runbook` |
-| Dec 8 | Tue | The ISSU that refused to upgrade — hidden operational state, not the documented procedure, killed it | ideas-2026-07-08 #2 | — |
-| Dec 10 | Thu | CI for network configs: pre-merge lint + dry-run diff, so a bad change fails in the PR, not at 2am | ideas-2026-07-08 #13 | — |
-| Dec 12 | Sat | The migration went to plan. The config inconsistencies that surfaced after were the real project | ideas-2026-07-08 #11 | — |
+| Dec 8 | Tue | The ISSU that refused to upgrade — hidden operational state, not the documented procedure, killed it | ideas-2026-07-08 #2 | SHIP · `what-the-device-remembers` |
+| Dec 10 | Thu | The script that worked because it ran as you — credentials are the part nobody designs, and the part that breaks on handover | ideas-2026-10-18 #14 | SHIP · `it-ran-as-you` |
+| Dec 12 | Sat | Dashboards expire — nobody owns the panel that has been wrong for a year, and everybody has stopped reading it | ideas-2026-10-18 #24 | SHIP · `dashboards-expire` |
 | Dec 15 | Tue | The "random slowness" that was unicast flooding — a MAC aging timer shorter than the ARP cache, and a switch flooding every unknown destination | ideas-2026-10-18 #4 | — |
 | Dec 17 | Thu | AI copilots are fastest at being confidently wrong. The senior skill is now *disagreeing* with the model | ideas-2026-07-08 #10 | — |
 | Dec 19 | Sat | A rollback plan that crosses an irreversible step is not a rollback plan | ideas-2026-10-18 #18 | — |
 | Dec 22 | Tue | The multicast problem that wasn't multicast — the network exposed an app design flaw | ideas-2026-07-08 #9 | — |
 
-**One adjacency to write around.** Dec 10 (`#13`, CI for network configs) argues what the marketing lane argued on Oct 19 with `test-before-it-touches-a-device` for Config Modeling. Seven weeks apart and a different lane, so it stands — but write it toward the pull-request workflow and the reviewer's experience, not toward "test it before it reaches production," or it reads as the same post in a different voice.
+**Swapped 2026-12-02.** Dec 10 and Dec 12 originally carried `ideas-2026-07-08 #13` (CI for network configs) and `#11` (the migration whose real project was the inconsistencies after). Checking them against published posts before drafting found both already used: `ci-cd-continuous-confidence` (Jul 8) argues against exactly the lint-and-dry-run confidence #13 would sell, and `docs-describe-reality` (Jul) tells the #11 migration story nearly word for word. Both are RETIRED in their file and replaced from `ideas-2026-10-18`. The adjacency note below no longer applies.
+
+**One adjacency to write around (superseded — see above).** Dec 10 (`#13`, CI for network configs) argues what the marketing lane argued on Oct 19 with `test-before-it-touches-a-device` for Config Modeling. Seven weeks apart and a different lane, so it stands — but write it toward the pull-request workflow and the reviewer's experience, not toward "test it before it reaches production," or it reads as the same post in a different voice.
 
 ## Business (all four on MZS · LI + IG full carousel · FB/X 16:9 hero)
 
@@ -33,7 +35,7 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 |------|-----|------|--------|--------|
 | Dec 2 | Wed | The support case that gets solved on the first touch: topology, timestamps, captures from both sides, what changed, what you already ruled out | ideas-2026-08-09 #4 | DONE · `first-touch` |
 | Dec 4 | Fri | Your most valuable asset isn't the config. It's the reason behind the config — and it lives in one person's head | ideas-2026-07-11 #8 | DONE · `the-reason-behind-it` |
-| Dec 6 | Sun | Technical debt has an interest rate, and it is paid in change windows | ideas-2026-10-18-business #16 | — |
+| Dec 6 | Sun | Technical debt has an interest rate, and it is paid in change windows | ideas-2026-10-18-business #16 | SHIP · `paid-in-change-windows` |
 | Dec 9 | Wed | Your DR site is a staffing problem — who drives there, who holds the badge, who is on shift at 3am on a holiday | ideas-2026-10-18-business #2 | — |
 | Dec 11 | Fri | What would you automate first if you actually trusted your data? Every automation conversation is secretly a data-quality conversation | ideas-2026-07-16 #7 | — |
 | Dec 13 | Sun | Every emergency change is a planned change somebody deferred | ideas-2026-10-18-business #31 | — |
