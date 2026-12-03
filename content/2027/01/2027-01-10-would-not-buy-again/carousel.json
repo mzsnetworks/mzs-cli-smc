@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "What would you\nnot buy again?",
+   "body": "And what is the *plan* for it?",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "Every estate has one",
+   "steps": [
+    "A platform that never delivered what the demo showed.",
+    "A tool only *one person* understood.",
+    "A product line the vendor quietly stopped investing in."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "The second question",
+   "body": "Usually gets\n*silence*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Why it stays",
+   "body": "Replacing it is a project.\nKeeping it is just\na *renewal*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "How regret accumulates",
+   "body": "Renewals that each looked\ncheaper than *leaving*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "A plan can be containment",
+   "body": "No new sites on it.\nNothing new built on top.\nA retirement *trigger*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Or a deliberate keep",
+   "body": "With the reasons\nwritten down — so renewal\nis a *choice*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What it can't be",
+   "body": "Inertia — the one option\nnobody ever *evaluated*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The test",
+   "body": "If the renewal arrived tomorrow,\nwould anyone have to\n*decide*?",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Or would it\njust get paid?",
+   "body": "When does its\nnext renewal arrive?\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

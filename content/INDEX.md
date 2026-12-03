@@ -4,6 +4,12 @@ Every idea, newest first. The **slug** is how you reference a post ("make a caro
 
 | Date | Slug | Title / Thesis | Renders | Visual | Status |
 |------|------|----------------|---------|--------|--------|
+| 2027-01-10 | `would-not-buy-again` | Every estate has a system nobody would buy again and no plan for it; regret accumulates through renewals that each looked cheaper than leaving | LI · FB · IG · X | carousel (10 png) + hero (16:9) | SHIP |
+| 2027-01-09 | `the-trust-boundary` | Where the network starts trusting DSCP decides whose idea of priority it accepts; trust boundaries drift outward one exception at a time | LI · IG | hero (16:9 + 4:5) | SHIP |
+| 2027-01-08 | `not-on-the-diagram` | Power and cooling decide more outages than routing designs and never appear on the network diagram | LI · FB · IG · X | carousel (10 png) + hero (16:9) | SHIP |
+| 2027-01-07 | `count-the-hosts-you-have` | Inherited VLANs were sized for a building that no longer exists; resize from what is there and draw domains around shared fate | LI · IG | hero (16:9 + 4:5) | SHIP |
+| 2027-01-06 | `departments-are-tenants` | Departments get provider-style segmentation without the tenant agreement; one page per segment turns arguments into lookups | LI · FB · IG · X | carousel (10 png) + hero (16:9) | SHIP |
+| 2027-01-05 | `no-quiet-hour` | The maintenance window is disappearing; change has to be safe while people are watching, not timed for when they are not | LI · IG | hero (16:9 + 4:5) | SHIP |
 | 2026-12-23 | `cost-per-site` | Organizations know the circuit bill per site and nothing else; the rest sits in budgets that never meet, and decisions get made on the visible part | LI · FB · IG · X | carousel (10 png) + hero (16:9) | PUBLISHED (sched Dec 23 4pm EST · Business — all four on MZS) |
 | 2026-12-22 | `two-links-is-not-twice` | ECMP hashes per flow, so one flow gets one link, and two members at 60% have no redundancy; '2x capacity' is a budget sentence | LI · IG | hero (16:9 + 4:5) | PUBLISHED (sched Dec 22 4pm EST · LI personal + IG) |
 | 2026-12-20 | `truck-roll-priced-in-days` | At a site with no local IT a mistake costs a dispatch and days; design for hands that are not there | LI · FB · IG · X | carousel (10 png) + hero (16:9) | PUBLISHED (sched Dec 20 4pm EST · Business — all four on MZS) |

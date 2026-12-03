@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Power and cooling\nare network constraints.",
+   "body": "And they're never on\nthe *diagram*.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "What the diagram doesn't show",
+   "steps": [
+    "Both supervisors fed from the *same PDU*.",
+    "That PDU sharing a UPS with the closet's cooling.",
+    "A branch closet with no cooling and a door kept shut."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "Redundant pair, one feed",
+   "body": "One device with\nextra *steps*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "A closet at its limit",
+   "body": "Links flap. Devices reboot.\nOptics degrade. On the\n*hottest* afternoons.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "An untested UPS",
+   "body": "A delay,\nnot *resilience*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Why it's missed",
+   "body": "Owned by facilities.\nNever reconciled with\nthe network *design*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Check 1 and 2",
+   "body": "Each feed traced to the *panel*.\nThe last UPS test\nunder real load.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Check 3 and 4",
+   "body": "Closet temperatures across\na *summer*. Who hears about\nfacilities maintenance.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The principle",
+   "body": "A design that ends at\nthe power cord stopped\none layer too *early*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Which feed is each half\nof your pair on?",
+   "body": "Trace it to the panel\nbefore you trust it.\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

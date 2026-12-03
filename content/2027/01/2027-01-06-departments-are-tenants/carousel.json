@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Departments behave like\ntenants with no contract.",
+   "body": "Multi-tenancy is *governance*,\nnot VRFs.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "A service provider",
+   "body": "Separates customers with VRFs.\nBacks it with an\n*agreement*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "An enterprise",
+   "body": "Builds the same separation.\nSkips the *agreement*.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "What nobody writes down",
+   "steps": [
+    "Who approves a route between two segments.",
+    "Whose change window applies to a shared service.",
+    "Who pays for one department's *growth*."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "And",
+   "body": "Who is allowed to say no\nto an *exception*?",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Without it",
+   "body": "Every question is negotiated\nmid-incident, by whoever\nis in the *room*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What we usually find",
+   "body": "The VRFs are fine.\nThe tenancy is *not*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The fix",
+   "body": "One page per segment.\nOwner. Reach. Approver.\n*Funding*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What it changes",
+   "body": "Arguments become lookups.\nExceptions become *decisions*,\nnot favors.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Who owns the boundary\nbetween your departments?",
+   "body": "The VRF is just where\ngovernance gets *enforced*.\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

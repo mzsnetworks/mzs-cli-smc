@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796268835481-0.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a dark network operations floor at 2am where most desks are empty, but through a large window behind them a city and a distant warehouse are still fully lit and busy, the network never actually quiet. Exactly one red element in the entire image: a single small red status light on one rack in the foreground — only one light, no second red light anywhere, nothing else red. Monitors on the desks are dark or show only a soft blank glow, no interface lines. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "LinkedIn (16:9).",
+   "qa": "Approved second roll. Empty operations floor at night with the city and a warehouse fully lit outside: the network is never actually quiet. Roll 1 rejected: two red lights on the rack, and monitors showing interface-like lines."
+  },
+  {
+   "file": "hero-02-ig.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796268793232-1.jpg",
+   "aspect": "4:5",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a dark network operations floor at 2am where most desks are empty, but through a large window behind them a city and a distant warehouse are still fully lit and busy, the network never actually quiet. Exactly one red element in the image: one small red status light on a single rack in the foreground, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Instagram (4:5).",
+   "qa": "Approved first roll. Same scene in portrait; single red light on the foreground rack."
+  }
+ ]
+}
