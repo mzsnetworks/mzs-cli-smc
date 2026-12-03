@@ -31,7 +31,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 15 | BE | Observation | The refresh you deferred three times is no longer a refresh. It is a migration | no | RETIRED 2027-01 plan (2026-12-02) — overlaps `eol-is-a-design-input` (Nov 10) |
 | 16 | BE | Reframe | Technical debt has an interest rate, and it is paid in change windows | no | PUBLISHED · `paid-in-change-windows` |
 | 17 | BE | Story | The site that was "temporary" for nine years, and what it cost to make permanent | no | — |
-| 18 | BE | Prediction | Cyber-insurance questionnaires will set network documentation standards before any regulator does — the questions are already getting specific | no | SHIP · `the-questionnaire` |
+| 18 | BE | Prediction | Cyber-insurance questionnaires will set network documentation standards before any regulator does — the questions are already getting specific | no | PUBLISHED · `the-questionnaire` |
 | 19 | BE | Story | The migration we stopped halfway, and why that was the right call | no | — |
 | 20 | BE | Question | What in your environment would you not buy again — and what is the plan for it? | no | PUBLISHED · `would-not-buy-again` |
 | 21 | ES | Reframe | Your ticket system is a data set. What your categories reveal about your network is usually unflattering | no | PUBLISHED · `your-tickets-are-data` |
@@ -40,13 +40,13 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 24 | ES | How-to | Make capacity review a calendar event: four inputs, one page, quarterly, before it becomes an incident | no | — |
 | 25 | ES | Contrarian | Your source of truth needs an API before it needs a GUI | no | — |
 | 26 | ES | Reframe | Change failure rate is the one number a board understands. Change volume tells them nothing | optional — only if it quotes a DORA figure | — |
-| 27 | ES | Observation | What a new engineer breaks in week one tells you what your guardrails actually are | no | SHIP · `week-one-guardrails` |
+| 27 | ES | Observation | What a new engineer breaks in week one tells you what your guardrails actually are | no | PUBLISHED · `week-one-guardrails` |
 | 28 | ES | Question | How far back can you investigate? Your retention policy already decided which incidents are solvable | no | — |
 | 29 | LP | Story | The outage that was not ours and cost us anyway — a third-party dependency nobody had mapped | no | — |
 | 30 | LP | Observation | The client who asked for redundancy and needed capacity. Two different problems, one budget line | no | — |
 | 31 | LP | Reframe | Every emergency change is a planned change somebody deferred | no | RETIRED 2026-12-02 — overlaps `the-change-you-didnt-make` (Oct 29) and would be the second deferred-cost post in a week after `paid-in-change-windows` (Dec 6) |
 | 32 | LP | Story | The audit finding that was actually an architecture finding | no | — |
-| 33 | LP | Observation | We stopped saying "best effort," and what we commit to instead | no | SHIP · `instead-of-best-effort` (written as general guidance, not a claim about MZS history) |
+| 33 | LP | Observation | We stopped saying "best effort," and what we commit to instead | no | PUBLISHED · `instead-of-best-effort` (written as general guidance, not a claim about MZS history) |
 | 34 | LP | Question | What does a 3am call reveal about your org chart? | no | — |
 | 35 | LP | Listicle | 4 signs an estate is one person away from a problem: a single approver, one admin account used by three people, no second pair of hands at the hardest site, undocumented local scripts | no | — |
 | 36 | LP | Contrarian | Most "we need better monitoring" conversations are really about who is allowed to act | no | — |
