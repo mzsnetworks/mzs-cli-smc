@@ -29,7 +29,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 13 | NA | Contrarian | When change gets cheap, it gets frequent — the second-order cost nobody models | no | — |
 | 14 | NA | Question | If your automation engineer took a month off, what would stop? | no | — |
 | 15 | BE | Observation | The refresh you deferred three times is no longer a refresh. It is a migration | no | — |
-| 16 | BE | Reframe | Technical debt has an interest rate, and it is paid in change windows | no | SHIP · `paid-in-change-windows` |
+| 16 | BE | Reframe | Technical debt has an interest rate, and it is paid in change windows | no | PUBLISHED · `paid-in-change-windows` |
 | 17 | BE | Story | The site that was "temporary" for nine years, and what it cost to make permanent | no | — |
 | 18 | BE | Prediction | Cyber-insurance questionnaires will set network documentation standards before any regulator does — the questions are already getting specific | no | — |
 | 19 | BE | Story | The migration we stopped halfway, and why that was the right call | no | — |
