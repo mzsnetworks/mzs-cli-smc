@@ -108,6 +108,8 @@ mkdirSync(tmp, { recursive: true });
 const f = join(tmp, 'infographic.html');
 writeFileSync(f, html);
 execFileSync(CHROME, ['--headless=new','--disable-gpu','--hide-scrollbars','--no-sandbox',
+  // let the Google Fonts webfonts load before the screenshot (see render-carousel.mjs)
+  '--virtual-time-budget=10000',
   '--force-device-scale-factor=2', `--window-size=${W},${H}`,
   `--screenshot=${resolve(join(postdir, 'infographic.png'))}`, `file://${resolve(f)}`],
   { stdio: 'ignore' });

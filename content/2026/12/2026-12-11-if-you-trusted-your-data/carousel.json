@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "What would you automate\nif you trusted your data?",
+   "body": "The answer is a *diagnostic*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Teams answer fast",
+   "body": "Push VLANs. Rotate credentials.\nGenerate firewall changes.\nBuild sites from a *template*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What's stopping them?",
+   "body": "Almost never the script.\nThe scripts *already exist*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "It's the data",
+   "body": "Nobody runs a script\nagainst data they\ndon't *believe*.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "Each one needs",
+   "steps": [
+    "An accurate list of which ports are access ports.",
+    "Every device — including the one *nobody inventoried*.",
+    "A source of truth that matches what's deployed."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "The costume",
+   "body": "A data problem\nwearing an *automation* costume.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Why projects stall",
+   "body": "The demo runs on a clean lab.\nProduction runs on an inventory\nlast reconciled *years ago*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The first project",
+   "body": "The list of data\nyou'd have to *trust*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What it involves",
+   "body": "Reconcile against the network.\nOne authority per fact.\nMake disagreements *visible*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "None of it demos well.",
+   "body": "All of it makes the\nscript *safe to run*.\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

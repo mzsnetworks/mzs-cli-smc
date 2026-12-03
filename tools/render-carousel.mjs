@@ -129,6 +129,9 @@ cfg.slides.forEach((s,i)=>{
   const html = join(tmp, `slide-${n}.html`);
   writeFileSync(html, page(s, n));
   execFileSync(CHROME, ['--headless=new','--disable-gpu','--hide-scrollbars','--no-sandbox',
+    // Without a time budget the screenshot can fire before the Google Fonts webfonts load, and the
+    // slide silently renders in the Georgia/Helvetica fallbacks (happened on 2026-12-02).
+    '--virtual-time-budget=10000',
     '--force-device-scale-factor=2', `--window-size=${W},${H}`,
     `--screenshot=${resolve(join(postdir, `carousel-${n}.png`))}`, `file://${resolve(html)}`],
     { stdio: 'ignore' });

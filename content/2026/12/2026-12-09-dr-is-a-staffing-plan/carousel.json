@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Your DR site is not\na technology problem.",
+   "body": "It's a *staffing* problem.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The design",
+   "body": "Replicated storage. A second circuit.\nA runbook with screenshots.\nThe *easier* question.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The harder question",
+   "body": "Who makes it work —\nat *3am in December*?",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "Ask",
+   "steps": [
+    "Who drives to the recovery site, and how long it takes.",
+    "Who holds a badge that opens the door.",
+    "Who on call has *actually performed* the failover."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "Those sound administrative",
+   "body": "They decide the\n*recovery time*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The usual pattern",
+   "body": "Not a broken design.\nA design that works\nfor *one person*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "It fails on the dates\ndisasters prefer",
+   "body": "Holidays. Weekends.\nThe week *two people* are out.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Test the people",
+   "body": "Not only the path.\nWhoever is on call —\n*not* whoever built it.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Time it from the page",
+   "body": "Not from the moment\nsomeone sits at a *keyboard*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Who on tonight's on-call\ncould fail over alone?",
+   "body": "That number is your\nreal recovery time.\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}
