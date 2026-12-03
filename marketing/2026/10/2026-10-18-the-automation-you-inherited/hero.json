@@ -1,0 +1,14 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796267838037-0.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: in the corner of a dark equipment room, an old worn small server sits on a cart, still running, its cables leading neatly into the racks beside it; a beam of flashlight falls on it from out of frame as if someone new has just found it; no person visible. Exactly one red element in the image: one small red activity light on the old server, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no letters, no logos on faceplates or screens. Cinematic moody lighting, minimalist composition.",
+   "usage": "linkedin-en, linkedin-es",
+   "generated": "2026-12-02",
+   "qa": "Approved first roll. An old worn server on a cart, still running and wired into the racks, caught in a newcomer's flashlight, carries 'something somebody built that nobody trusts yet'. One red activity light."
+  }
+ ],
+ "notes": "Text-free hero carrying both the Spanish (2 PM) and English (4 PM) posts. Zipline URL expires about 2027-03-02 (90 days); it is still live for this post's Monday, but re-upload the local hero-01.jpg if publishing later."
+}

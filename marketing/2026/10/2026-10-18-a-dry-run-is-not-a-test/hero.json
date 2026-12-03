@@ -1,0 +1,14 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796267838060-2.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: on a dark desk in the foreground, a glowing cream wireframe model of a network rack, clean and perfect, while behind it in the shadows stands the real rack, physical and dim, with cables and equipment the model does not show. Exactly one red element in the image: one small red status light on the real rack in the background, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no letters, no logos on faceplates or screens. Cinematic moody lighting, minimalist composition.",
+   "usage": "linkedin-en, linkedin-es",
+   "generated": "2026-12-02",
+   "qa": "Approved first roll. A perfect wireframe model of a rack in front of the dim, messier real one carries 'the model is clean; the service is what it is'. One red status light on the real rack."
+  }
+ ],
+ "notes": "Text-free hero carrying both the Spanish (2 PM) and English (4 PM) posts. Zipline URL expires about 2027-03-02 (90 days); it is still live for this post's Monday, but re-upload the local hero-01.jpg if publishing later."
+}

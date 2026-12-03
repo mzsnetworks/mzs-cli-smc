@@ -1,0 +1,14 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796267838040-1.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a single long rack of identical network switches seen at an angle, the patch cables perfectly neat and parallel at the near end, becoming gradually more tangled and irregular toward the far end. Exactly one red element in the image: one single red patch cable at the point where the neat cabling first starts to go irregular, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no letters, no logos on faceplates or screens. Cinematic moody lighting, minimalist composition.",
+   "usage": "linkedin-en, linkedin-es",
+   "generated": "2026-12-02",
+   "qa": "Approved first roll. Cabling neat at one end of the rack and progressively tangled toward the other carries 'variation reintroduced at a rate'. The single red cable marks where the disorder starts."
+  }
+ ],
+ "notes": "Text-free hero carrying both the Spanish (2 PM) and English (4 PM) posts. Zipline URL expires about 2027-03-02 (90 days); it is still live for this post's Monday, but re-upload the local hero-01.jpg if publishing later."
+}
