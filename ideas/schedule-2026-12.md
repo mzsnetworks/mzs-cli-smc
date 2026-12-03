@@ -20,9 +20,9 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 | Dec 8 | Tue | The ISSU that refused to upgrade — hidden operational state, not the documented procedure, killed it | ideas-2026-07-08 #2 | DONE · `what-the-device-remembers` |
 | Dec 10 | Thu | The script that worked because it ran as you — credentials are the part nobody designs, and the part that breaks on handover | ideas-2026-10-18 #14 | DONE · `it-ran-as-you` |
 | Dec 12 | Sat | Dashboards expire — nobody owns the panel that has been wrong for a year, and everybody has stopped reading it | ideas-2026-10-18 #24 | DONE · `dashboards-expire` |
-| Dec 15 | Tue | The "random slowness" that was unicast flooding — a MAC aging timer shorter than the ARP cache, and a switch flooding every unknown destination | ideas-2026-10-18 #4 | SHIP · `random-slowness-was-flooding` |
-| Dec 17 | Thu | Severity gets assigned before anyone knows the impact, and it almost never gets revised downward | ideas-2026-10-18 #36 | SHIP · `severity-only-goes-up` |
-| Dec 19 | Sat | A rollback plan that crosses an irreversible step is not a rollback plan | ideas-2026-10-18 #18 | SHIP · `rollback-crosses-a-line` |
+| Dec 15 | Tue | The "random slowness" that was unicast flooding — a MAC aging timer shorter than the ARP cache, and a switch flooding every unknown destination | ideas-2026-10-18 #4 | DONE · `random-slowness-was-flooding` |
+| Dec 17 | Thu | Severity gets assigned before anyone knows the impact, and it almost never gets revised downward | ideas-2026-10-18 #36 | DONE · `severity-only-goes-up` |
+| Dec 19 | Sat | A rollback plan that crosses an irreversible step is not a rollback plan | ideas-2026-10-18 #18 | DONE · `rollback-crosses-a-line` |
 | Dec 22 | Tue | The multicast problem that wasn't multicast — the network exposed an app design flaw | ideas-2026-07-08 #9 | — |
 
 **Swapped 2026-12-02.** Dec 10 and Dec 12 originally carried `ideas-2026-07-08 #13` (CI for network configs) and `#11` (the migration whose real project was the inconsistencies after). Checking them against published posts before drafting found both already used: `ci-cd-continuous-confidence` (Jul 8) argues against exactly the lint-and-dry-run confidence #13 would sell, and `docs-describe-reality` (Jul) tells the #11 migration story nearly word for word. Both are RETIRED in their file and replaced from `ideas-2026-10-18`. The adjacency note below no longer applies.
@@ -38,9 +38,9 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 | Dec 6 | Sun | Technical debt has an interest rate, and it is paid in change windows | ideas-2026-10-18-business #16 | DONE · `paid-in-change-windows` |
 | Dec 9 | Wed | Your DR site is a staffing problem — who drives there, who holds the badge, who is on shift at 3am on a holiday | ideas-2026-10-18-business #2 | DONE · `dr-is-a-staffing-plan` |
 | Dec 11 | Fri | What would you automate first if you actually trusted your data? Every automation conversation is secretly a data-quality conversation | ideas-2026-07-16 #7 | DONE · `if-you-trusted-your-data` |
-| Dec 13 | Sun | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | ideas-2026-10-18-business #4 | SHIP · `decommissioning-is-a-project` |
-| Dec 16 | Wed | Your ticket system is a data set — what your categories reveal about your network is usually unflattering | ideas-2026-10-18-business #21 | SHIP · `your-tickets-are-data` |
-| Dec 18 | Fri | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | ideas-2026-10-18-business #1 | SHIP · `capacity-is-a-procurement-calendar` |
+| Dec 13 | Sun | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | ideas-2026-10-18-business #4 | DONE · `decommissioning-is-a-project` |
+| Dec 16 | Wed | Your ticket system is a data set — what your categories reveal about your network is usually unflattering | ideas-2026-10-18-business #21 | DONE · `your-tickets-are-data` |
+| Dec 18 | Fri | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | ideas-2026-10-18-business #1 | DONE · `capacity-is-a-procurement-calendar` |
 | Dec 20 | Sun | 4 automations that pay for themselves in a quarter, and none of them are provisioning: evidence collection, pre-change validation, inventory reconciliation, access audits | ideas-2026-08-30 #16 | — |
 | Dec 23 | Wed | What does your network cost per site, per month? Most organizations can name the circuit bill and nothing else | ideas-2026-08-30 #4 | — |
 

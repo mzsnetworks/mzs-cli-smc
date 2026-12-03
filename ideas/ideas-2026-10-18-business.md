@@ -14,10 +14,10 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 
 | # | Pillar | Format | Idea (specific angle) | Cited stat? | Developed? |
 |---|--------|--------|-----------------------|-------------|------------|
-| 1 | ENO | Contrarian | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | no | SHIP · `capacity-is-a-procurement-calendar` |
+| 1 | ENO | Contrarian | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | no | PUBLISHED · `capacity-is-a-procurement-calendar` |
 | 2 | ENO | Observation | Your DR site is a staffing problem. Who drives there, who holds the badge, who is on shift at 3am on a holiday | no | PUBLISHED · `dr-is-a-staffing-plan` |
 | 3 | ENO | Reframe | Inside one enterprise, departments behave like tenants with no contract. Multi-tenancy is governance, not VRFs | no | — |
-| 4 | ENO | How-to | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | no | SHIP · `decommissioning-is-a-project` |
+| 4 | ENO | How-to | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | no | PUBLISHED · `decommissioning-is-a-project` |
 | 5 | ENO | Observation | At a site with no local IT, every design decision is a truck-roll decision priced in days | no | — |
 | 6 | ENO | Question | Does your WAN SLA measure the circuit, or the path your traffic actually takes? | no | — |
 | 7 | ENO | Observation | Power and cooling are network constraints that never appear on the network diagram | no | — |
@@ -34,7 +34,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 18 | BE | Prediction | Cyber-insurance questionnaires will set network documentation standards before any regulator does — the questions are already getting specific | no | — |
 | 19 | BE | Story | The migration we stopped halfway, and why that was the right call | no | — |
 | 20 | BE | Question | What in your environment would you not buy again — and what is the plan for it? | no | — |
-| 21 | ES | Reframe | Your ticket system is a data set. What your categories reveal about your network is usually unflattering | no | SHIP · `your-tickets-are-data` |
+| 21 | ES | Reframe | Your ticket system is a data set. What your categories reveal about your network is usually unflattering | no | PUBLISHED · `your-tickets-are-data` |
 | 22 | ES | Contrarian | An alert with no name attached is not monitoring. It is noise with a timestamp | no | — |
 | 23 | ES | Observation | The report nobody reads describes a process that does not exist | no | — |
 | 24 | ES | How-to | Make capacity review a calendar event: four inputs, one page, quarterly, before it becomes an incident | no | — |
