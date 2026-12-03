@@ -18,7 +18,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 2 | ENO | Observation | Your DR site is a staffing problem. Who drives there, who holds the badge, who is on shift at 3am on a holiday | no | PUBLISHED · `dr-is-a-staffing-plan` |
 | 3 | ENO | Reframe | Inside one enterprise, departments behave like tenants with no contract. Multi-tenancy is governance, not VRFs | no | — |
 | 4 | ENO | How-to | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | no | PUBLISHED · `decommissioning-is-a-project` |
-| 5 | ENO | Observation | At a site with no local IT, every design decision is a truck-roll decision priced in days | no | — |
+| 5 | ENO | Observation | At a site with no local IT, every design decision is a truck-roll decision priced in days | no | SHIP · `truck-roll-priced-in-days` |
 | 6 | ENO | Question | Does your WAN SLA measure the circuit, or the path your traffic actually takes? | no | — |
 | 7 | ENO | Observation | Power and cooling are network constraints that never appear on the network diagram | no | — |
 | 8 | ENO | Listicle | 5 questions before adding a site: who supports it, what the lead times are, how it fails, what it costs monthly, who notices first | no | — |

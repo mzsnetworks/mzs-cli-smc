@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796267170167-0.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: two parallel glowing light paths running side by side through a dark space, like two fiber links, where one path carries a single thick bright cream beam and the other path is almost completely dark and empty. Exactly one red element in the entire image: a single small solid red block at the point where the two paths split. Only one; no red dots, no red glow, no other red anywhere. Absolutely no graphs, no waveforms, no numbers. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "LinkedIn (16:9).",
+   "qa": "Approved second roll. One path lit, its twin dark, a single red block at the split: one flow on one link. Roll 1 rejected: three or four red dots at the split."
+  },
+  {
+   "file": "hero-02-ig.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796267138766-2.jpg",
+   "aspect": "4:5",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: two parallel glowing light paths running side by side through a dark space, like two fiber links, where one path carries a single thick bright cream beam and the other path is almost completely dark and empty. Exactly one red element in the image: one small red marker at the point where the two paths split, nothing else red. Absolutely no graphs, no waveforms, no numbers. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Instagram (4:5).",
+   "qa": "Approved first roll. Lit path beside a dark channel, single red marker at the junction."
+  }
+ ]
+}

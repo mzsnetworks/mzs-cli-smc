@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "What does your network\ncost per site, per month?",
+   "body": "Most can name the *circuit bill*.\nNothing else.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The visible part",
+   "body": "The circuit —\nbecause it arrives\nas an *invoice*.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "The rest",
+   "steps": [
+    "Hardware depreciation, support contracts, licensing.",
+    "Per-device monitoring and security subscriptions.",
+    "Engineering hours on tickets — and *dispatches* nobody totals."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "Budgets that never meet",
+   "body": "Every line lives\nin a different\n*budget*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Add it up",
+   "body": "The circuit is often\nnot the *largest* line.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Why it matters",
+   "body": "Decisions get made on\nthe part people\ncan *see*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The cheap-looking branch",
+   "body": "Cheap circuit.\nFar more than its share\nof *tickets*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Build the number",
+   "body": "Allocate each category across sites.\nEngineering time from tickets.\nOnce a year. *Rough is fine.*",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What you get",
+   "body": "A figure finance and\nengineering can both\n*argue with*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Connect vs own.",
+   "body": "Do you know your most\nexpensive site?\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

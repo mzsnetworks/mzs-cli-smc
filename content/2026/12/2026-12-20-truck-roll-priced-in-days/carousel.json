@@ -1,0 +1,77 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "At a site with no local IT,",
+   "body": "every decision is a *truck roll* —\npriced in days.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "At headquarters",
+   "body": "A mistake costs minutes.\nWalk to the closet.\n*Reseat* the cable.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "At a remote branch",
+   "body": "The same mistake costs\na dispatch, a day,\nand the *wait*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The usual design",
+   "body": "Remote sites built\nas if they were\n*headquarters*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Ask about hands,\nnot bandwidth",
+   "body": "Can everything be power-cycled\nremotely — including the\n*remote-access* device?",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "A way in",
+   "body": "That doesn't depend on\nthe thing that *failed*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Labels and spares",
+   "body": "Instructions a non-engineer\ncan follow at 7am.\nA *preconfigured* spare.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Changes that undo themselves",
+   "body": "Or the failed change\nwaits for someone\nto *arrive*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The rule",
+   "body": "Every recovery possible\nfrom elsewhere — or by\nsomeone who isn't an *engineer*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Which of your sites\nwould wait for a drive?",
+   "body": "Anything that needs an engineer\non site is a *multi-day* outage.\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

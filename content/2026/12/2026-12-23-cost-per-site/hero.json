@@ -1,0 +1,13 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796267138773-3.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: an iceberg in calm dark water at night, where only a thin network cable and a small junction box sit above the waterline while beneath the surface a vast dark structure of racks, cables and equipment extends far down, faintly lit in cream. Exactly one red element in the image: a small red buoy floating at the waterline beside the visible tip, nothing else red. No text, no numbers, no currency symbols. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Facebook + X (16:9). LinkedIn and Instagram take the full 10-slide carousel.",
+   "qa": "Approved first roll. Iceberg with a single cable and junction box above water and racks of equipment below carries 'the circuit is the visible tip'. Red buoy is the only red. The ice reads light grey-white rather than cream; accepted."
+  }
+ ]
+}
