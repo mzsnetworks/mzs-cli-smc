@@ -21,14 +21,14 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 5 | ENO | Observation | At a site with no local IT, every design decision is a truck-roll decision priced in days | no | PUBLISHED · `truck-roll-priced-in-days` |
 | 6 | ENO | Question | Does your WAN SLA measure the circuit, or the path your traffic actually takes? | no | — |
 | 7 | ENO | Observation | Power and cooling are network constraints that never appear on the network diagram | no | — |
-| 8 | ENO | Listicle | 5 questions before adding a site: who supports it, what the lead times are, how it fails, what it costs monthly, who notices first | no | — |
+| 8 | ENO | Listicle | 5 questions before adding a site: who supports it, what the lead times are, how it fails, what it costs monthly, who notices first | no | RETIRED 2027-01 plan (2026-12-02) — overlaps `branch-build-two-days` (Oct 11) |
 | 9 | NA | Reframe | Automation ROI is measured in avoided change windows, not hours saved. Finance understands windows | no | — |
-| 10 | NA | Contrarian | Standardize before you automate. Automating six snowflakes gives you six scripts and no standard | no | — |
-| 11 | NA | Observation | Automation projects die in the approval workflow, not in the code | no | — |
+| 10 | NA | Contrarian | Standardize before you automate. Automating six snowflakes gives you six scripts and no standard | no | RETIRED 2027-01 plan (2026-12-02) — same thesis as `standardize-before-automate` (Jul 22) |
+| 11 | NA | Observation | Automation projects die in the approval workflow, not in the code | no | RETIRED 2027-01 plan (2026-12-02) — overlaps Marketing `your-side-of-the-engagement` (Feb 8, 2027) |
 | 12 | NA | How-to | Give automation an audit trail before you give it a scheduler: who ran what, against which intent, with what result | no | — |
 | 13 | NA | Contrarian | When change gets cheap, it gets frequent — the second-order cost nobody models | no | — |
 | 14 | NA | Question | If your automation engineer took a month off, what would stop? | no | — |
-| 15 | BE | Observation | The refresh you deferred three times is no longer a refresh. It is a migration | no | — |
+| 15 | BE | Observation | The refresh you deferred three times is no longer a refresh. It is a migration | no | RETIRED 2027-01 plan (2026-12-02) — overlaps `eol-is-a-design-input` (Nov 10) |
 | 16 | BE | Reframe | Technical debt has an interest rate, and it is paid in change windows | no | PUBLISHED · `paid-in-change-windows` |
 | 17 | BE | Story | The site that was "temporary" for nine years, and what it cost to make permanent | no | — |
 | 18 | BE | Prediction | Cyber-insurance questionnaires will set network documentation standards before any regulator does — the questions are already getting specific | no | — |
