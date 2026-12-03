@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Technical debt\nhas an interest rate.",
+   "body": "You pay it in *change windows*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The principal",
+   "body": "What the rebuild would cost.\nLarge — so the\nconversation *ends*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The interest",
+   "body": "Every change that takes longer\nbecause of what is\n*already there*.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "What it looks like",
+   "steps": [
+    "A separate procedure for the three sites on the old template.",
+    "An upgrade waiting on the device nobody wants to reboot.",
+    "A rollback plan with an *extra page* for the exception."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "Where it shows up",
+   "body": "Not in any debt report.\nIn a ninety-minute window\nthat needed *three hours*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "It compounds",
+   "body": "Each workaround gets one change through.\nThe next change has to\nwork around the *workaround*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What slows an estate",
+   "body": "Not one bad decision.\nThe procedures that\n*grew around it*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Why nothing gets approved",
+   "body": "Finance sees the principal.\nNobody shows them\nthe *interest*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "So count it",
+   "body": "Ten change windows.\nTime spent on steps that exist\nonly because of an *old decision*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "That number is\nyour interest rate.",
+   "body": "How much of your last window\nwent to the past?\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

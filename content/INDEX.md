@@ -4,6 +4,7 @@ Every idea, newest first. The **slug** is how you reference a post ("make a caro
 
 | Date | Slug | Title / Thesis | Renders | Visual | Status |
 |------|------|----------------|---------|--------|--------|
+| 2026-12-06 | `paid-in-change-windows` | Debt talks price the principal and stall; the interest is the time every change spends working around what already exists, and it compounds | LI · FB · IG · X | carousel (10 png) · hero pending | SHIP |
 | 2026-12-05 | `the-missing-runbook` | Alert noise is alerts nobody can act on, not alert volume; correlating them produces a tidier version of the same problem | LI · IG | hero (16:9 + 4:5) | PUBLISHED (sched Dec 5 4pm EST · LI personal + IG) |
 | 2026-12-03 | `toil-you-enshrined` | Five things automated that should have been deleted — automation drops the cost of a task to zero, and nothing that costs zero gets reviewed again | LI · IG | hero (16:9 + 4:5) | PUBLISHED (sched Dec 3 4pm EST · LI personal + IG) |
 | 2026-12-01 | `why-is-it-still-there` | The oldest device in the path survives for organizational reasons; the useful question is dependency and who would have to agree, not age | LI · IG | hero (16:9 + 4:5) | PUBLISHED (sched Dec 1 4pm EST · LI personal + IG) |
