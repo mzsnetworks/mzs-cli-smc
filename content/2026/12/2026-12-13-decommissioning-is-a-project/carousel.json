@@ -1,0 +1,77 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Decommissioning\nis not a ticket.",
+   "body": "It's a project with a *blast radius*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Turning something on",
+   "body": "Design review. Change window.\nRollback plan.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Turning something off",
+   "body": "A line in a queue —\nbecause removal\n*feels* safe.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "1 · Live traffic",
+   "body": "Who is still sending it traffic?\nCounters and flows,\n*not* the diagram.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "2 · References",
+   "body": "Static routes. ACLs. DNS.\nSyslog and SNMP targets\n*elsewhere*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "3 · The contract",
+   "body": "Auto-renewal. Notice period.\nUnplugged in March,\n*billing* until it lapses.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "4 · Keep, then wipe",
+   "body": "Final config and logs first.\nThen wipe — a retired box\nstill holds *credentials*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "5 · Every record",
+   "body": "Inventory. Monitoring. IPAM.\nDiagrams. Vendor portal.\nMiss one: a *ghost*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Why it's skipped",
+   "body": "Decommissioning has\nno owner once\nthe ticket *closes*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Switched off\nis not removed.",
+   "body": "What's still running because\nnobody finished turning it off?\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

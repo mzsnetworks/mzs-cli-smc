@@ -1,0 +1,80 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Capacity planning is a\nprocurement calendar.",
+   "body": "Not a *bandwidth* question.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The old model",
+   "body": "Watch utilization.\nSet a threshold.\nOrder when it's *crossed*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Why it worked",
+   "body": "The upgrade arrived\nsoon after it was\n*ordered*.",
+   "motif": "none"
+  },
+  {
+   "type": "triad",
+   "title": "What changed",
+   "steps": [
+    "A circuit can need a survey, construction and a provisioning queue.",
+    "Switches and optics have had *long, unpredictable* lead times.",
+    "A refresh needs budget approval before it needs an engineer."
+   ]
+  },
+  {
+   "type": "body",
+   "title": "The real constraint",
+   "body": "Not bandwidth.\n*Lead time* — and it's not\non any dashboard.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The threshold moves",
+   "body": "Not \"when is it full?\"\nbut \"when must we *order*?\"",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The data changes",
+   "body": "Real lead time beside\nevery trend — from the\n*last real order*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The conversation changes",
+   "body": "\"Order by March for\nSeptember's growth.\"\nA sentence a budget can *act on*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Most capacity crises",
+   "body": "Were visible a year earlier.\nThe graph was fine.\nThe order was *late*.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "When do you have\nto place the order?",
+   "body": "What's the lead time on what\nyour network needs next?\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

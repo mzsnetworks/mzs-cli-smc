@@ -1,0 +1,13 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796266376457-0.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a tall dark wall of filing drawers in a dim archive, almost all closed, with one drawer pulled open and overflowing with identical cream index cards, far more than any other drawer could hold. Exactly one red element in the entire image: the small label holder on the front of the overflowing drawer is red. There are no tabs, no flags and no markers anywhere; every card is plain cream; no other red at all. No writing on any card or label. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Facebook + X (16:9). LinkedIn and Instagram take the full 10-slide carousel.",
+   "qa": "Approved third roll. One drawer in a wall of closed ones, overflowing with identical cards, carries 'one site generating far more tickets than its size justifies'. Red is confined to that one drawer (label holder and handle, both muted), accepted as a single accent. Rolls 1 and 2 rejected: a separate red tab on the cards in addition to the drawer's red."
+  }
+ ]
+}

@@ -14,10 +14,10 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 
 | # | Pillar | Format | Idea (specific angle) | Cited stat? | Developed? |
 |---|--------|--------|-----------------------|-------------|------------|
-| 1 | ENO | Contrarian | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | no | — |
+| 1 | ENO | Contrarian | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | no | SHIP · `capacity-is-a-procurement-calendar` |
 | 2 | ENO | Observation | Your DR site is a staffing problem. Who drives there, who holds the badge, who is on shift at 3am on a holiday | no | PUBLISHED · `dr-is-a-staffing-plan` |
 | 3 | ENO | Reframe | Inside one enterprise, departments behave like tenants with no contract. Multi-tenancy is governance, not VRFs | no | — |
-| 4 | ENO | How-to | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | no | — |
+| 4 | ENO | How-to | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | no | SHIP · `decommissioning-is-a-project` |
 | 5 | ENO | Observation | At a site with no local IT, every design decision is a truck-roll decision priced in days | no | — |
 | 6 | ENO | Question | Does your WAN SLA measure the circuit, or the path your traffic actually takes? | no | — |
 | 7 | ENO | Observation | Power and cooling are network constraints that never appear on the network diagram | no | — |
@@ -34,7 +34,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 18 | BE | Prediction | Cyber-insurance questionnaires will set network documentation standards before any regulator does — the questions are already getting specific | no | — |
 | 19 | BE | Story | The migration we stopped halfway, and why that was the right call | no | — |
 | 20 | BE | Question | What in your environment would you not buy again — and what is the plan for it? | no | — |
-| 21 | ES | Reframe | Your ticket system is a data set. What your categories reveal about your network is usually unflattering | no | — |
+| 21 | ES | Reframe | Your ticket system is a data set. What your categories reveal about your network is usually unflattering | no | SHIP · `your-tickets-are-data` |
 | 22 | ES | Contrarian | An alert with no name attached is not monitoring. It is noise with a timestamp | no | — |
 | 23 | ES | Observation | The report nobody reads describes a process that does not exist | no | — |
 | 24 | ES | How-to | Make capacity review a calendar event: four inputs, one page, quarterly, before it becomes an incident | no | — |
@@ -44,7 +44,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | 28 | ES | Question | How far back can you investigate? Your retention policy already decided which incidents are solvable | no | — |
 | 29 | LP | Story | The outage that was not ours and cost us anyway — a third-party dependency nobody had mapped | no | — |
 | 30 | LP | Observation | The client who asked for redundancy and needed capacity. Two different problems, one budget line | no | — |
-| 31 | LP | Reframe | Every emergency change is a planned change somebody deferred | no | — |
+| 31 | LP | Reframe | Every emergency change is a planned change somebody deferred | no | RETIRED 2026-12-02 — overlaps `the-change-you-didnt-make` (Oct 29) and would be the second deferred-cost post in a week after `paid-in-change-windows` (Dec 6) |
 | 32 | LP | Story | The audit finding that was actually an architecture finding | no | — |
 | 33 | LP | Observation | We stopped saying "best effort," and what we commit to instead | no | — |
 | 34 | LP | Question | What does a 3am call reveal about your org chart? | no | — |

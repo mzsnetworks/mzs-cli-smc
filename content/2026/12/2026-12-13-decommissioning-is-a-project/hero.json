@@ -1,0 +1,13 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796266352590-0.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: a single old network switch half pulled out of a dark rack on its rails, its cables already unplugged and hanging loose, yet one thin cable still connected to it from somewhere out of frame. Exactly one red element in the entire image: a single small red status light on the half-removed switch, only one light, no second red light anywhere, nothing else red. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Facebook + X (16:9). LinkedIn and Instagram take the full 10-slide carousel.",
+   "qa": "Approved second roll. A switch half slid out on its rails, mostly unplugged but with one cable still attached, carries 'removal has a long tail'. Roll 1 rejected: two red status lights."
+  }
+ ]
+}

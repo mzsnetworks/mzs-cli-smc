@@ -1,0 +1,77 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "brand": {
+  "navy": "#161a45",
+  "cream": "#F4EFE3",
+  "red": "#eb2027",
+  "titleFont": "Cormorant Garamond",
+  "bodyFont": "Lato",
+  "handle": "@mzsnetworks",
+  "url": "mzsnetworks.com"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Your ticket system\nis a data set.",
+   "body": "And it's usually *unflattering*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "How tickets get worked",
+   "body": "Open. Work. Close.\nA *queue* —\nnever read in aggregate.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Try this",
+   "body": "Pull a year of tickets.\nSort by category\nand *site*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Pattern 1",
+   "body": "One site far busier\nthan its size justifies.\nRarely *bad luck*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "What's behind it",
+   "body": "One design decision.\nOne aging device.\nOne *undocumented* exception.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Pattern 2",
+   "body": "\"No fault found.\"\n\"Self-cleared.\"\nNot resolved — *quiet*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "Pattern 3",
+   "body": "A catch-all category\nholding most of the volume —\nand hiding every *trend*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "No new tooling",
+   "body": "Read the queue as evidence\nonce a quarter.\nCategories that *answer questions*.",
+   "motif": "none"
+  },
+  {
+   "type": "body",
+   "title": "The goal",
+   "body": "Fix the few causes\n*once* — instead of\nclosing them forever.",
+   "motif": "none"
+  },
+  {
+   "type": "cta",
+   "title": "Your tickets know\nwhere it hurts.",
+   "body": "Which site would top\nyour list today?\n\nFollow *@mzsnetworks*",
+   "motif": "none"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "images": [
+  {
+   "file": "hero-01.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796266352598-2.jpg",
+   "aspect": "16:9",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: an empty incident bridge room at night: a long dark conference table, a speakerphone in the middle, and on the wall a single large semicircular arc-shaped gauge, like a pressure gauge, mounted on the wall, with no numbers or markings, its needle pushed all the way to the far right end stop of the arc and resting against it; clearly a gauge, not a clock. Exactly one red element in the image: the gauge's needle, nothing else red. No tick-mark numerals, no text. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "LinkedIn (16:9).",
+   "qa": "Approved second roll. A semicircular gauge pinned against its end stop over an empty bridge table carries 'severity stays at maximum after the room has emptied'. Roll 1 rejected: a round dial with one needle read as a wall clock, not a gauge."
+  },
+  {
+   "file": "hero-02-ig.jpg",
+   "url": "https://zipline.mzstools.net/raw/smc-1796266291569-5.jpg",
+   "aspect": "4:5",
+   "prompt": "Premium editorial illustration, high-end tech magazine style. Full-bleed edge-to-edge artwork: no border, no cream margin, no white matting, no picture frame. The scene: an empty incident bridge room at night: a long dark conference table, a speakerphone in the middle, and on the wall a single large rotary dial gauge with no numbers or markings, its needle pinned hard at the top of its range. Exactly one red element in the image: the gauge's needle, nothing else red. No tick-mark numerals, no text. Deep dark navy (#161a45) dominant palette, every background surface deep dark navy, soft cream (#F4EFE3) highlights. Never blue, never cyan, no teal anywhere, no green, no purple. No labels, no signage, no text, no numerals, no logos on faceplates. Cinematic moody lighting, minimalist composition.",
+   "generated": "2026-12-02",
+   "usage": "Instagram (4:5).",
+   "qa": "Approved first roll. Round dial but the needle is pushed high with motion blur, which reads as pinned; empty bridge table."
+  }
+ ]
+}
