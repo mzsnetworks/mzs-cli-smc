@@ -36,8 +36,8 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 | Dec 2 | Wed | The support case that gets solved on the first touch: topology, timestamps, captures from both sides, what changed, what you already ruled out | ideas-2026-08-09 #4 | DONE · `first-touch` |
 | Dec 4 | Fri | Your most valuable asset isn't the config. It's the reason behind the config — and it lives in one person's head | ideas-2026-07-11 #8 | DONE · `the-reason-behind-it` |
 | Dec 6 | Sun | Technical debt has an interest rate, and it is paid in change windows | ideas-2026-10-18-business #16 | DONE · `paid-in-change-windows` |
-| Dec 9 | Wed | Your DR site is a staffing problem — who drives there, who holds the badge, who is on shift at 3am on a holiday | ideas-2026-10-18-business #2 | SHIP · `dr-is-a-staffing-plan` |
-| Dec 11 | Fri | What would you automate first if you actually trusted your data? Every automation conversation is secretly a data-quality conversation | ideas-2026-07-16 #7 | SHIP · `if-you-trusted-your-data` |
+| Dec 9 | Wed | Your DR site is a staffing problem — who drives there, who holds the badge, who is on shift at 3am on a holiday | ideas-2026-10-18-business #2 | DONE · `dr-is-a-staffing-plan` |
+| Dec 11 | Fri | What would you automate first if you actually trusted your data? Every automation conversation is secretly a data-quality conversation | ideas-2026-07-16 #7 | DONE · `if-you-trusted-your-data` |
 | Dec 13 | Sun | Every emergency change is a planned change somebody deferred | ideas-2026-10-18-business #31 | — |
 | Dec 16 | Wed | Every snowflake branch is a support contract you pay twice — standardization isn't tidiness, it's the only thing that makes automation possible | ideas-2026-08-09 #5 | — |
 | Dec 18 | Fri | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | ideas-2026-10-18-business #1 | — |

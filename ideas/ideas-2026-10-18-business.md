@@ -15,7 +15,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 | # | Pillar | Format | Idea (specific angle) | Cited stat? | Developed? |
 |---|--------|--------|-----------------------|-------------|------------|
 | 1 | ENO | Contrarian | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | no | — |
-| 2 | ENO | Observation | Your DR site is a staffing problem. Who drives there, who holds the badge, who is on shift at 3am on a holiday | no | SHIP · `dr-is-a-staffing-plan` |
+| 2 | ENO | Observation | Your DR site is a staffing problem. Who drives there, who holds the badge, who is on shift at 3am on a holiday | no | PUBLISHED · `dr-is-a-staffing-plan` |
 | 3 | ENO | Reframe | Inside one enterprise, departments behave like tenants with no contract. Multi-tenancy is governance, not VRFs | no | — |
 | 4 | ENO | How-to | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | no | — |
 | 5 | ENO | Observation | At a site with no local IT, every design decision is a truck-roll decision priced in days | no | — |
