@@ -23,7 +23,7 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 | Dec 15 | Tue | The "random slowness" that was unicast flooding — a MAC aging timer shorter than the ARP cache, and a switch flooding every unknown destination | ideas-2026-10-18 #4 | DONE · `random-slowness-was-flooding` |
 | Dec 17 | Thu | Severity gets assigned before anyone knows the impact, and it almost never gets revised downward | ideas-2026-10-18 #36 | DONE · `severity-only-goes-up` |
 | Dec 19 | Sat | A rollback plan that crosses an irreversible step is not a rollback plan | ideas-2026-10-18 #18 | DONE · `rollback-crosses-a-line` |
-| Dec 22 | Tue | Load balancing is not failover — ECMP hashes per flow, so "2x capacity" is a budget sentence, not a throughput one | ideas-2026-10-18 #1 | SHIP · `two-links-is-not-twice` |
+| Dec 22 | Tue | Load balancing is not failover — ECMP hashes per flow, so "2x capacity" is a budget sentence, not a throughput one | ideas-2026-10-18 #1 | DONE · `two-links-is-not-twice` |
 
 **Swapped 2026-12-02.** Dec 10 and Dec 12 originally carried `ideas-2026-07-08 #13` (CI for network configs) and `#11` (the migration whose real project was the inconsistencies after). Checking them against published posts before drafting found both already used: `ci-cd-continuous-confidence` (Jul 8) argues against exactly the lint-and-dry-run confidence #13 would sell, and `docs-describe-reality` (Jul) tells the #11 migration story nearly word for word. Both are RETIRED in their file and replaced from `ideas-2026-10-18`. The adjacency note below no longer applies.
 
@@ -41,8 +41,8 @@ Planned 2026-10-18, oldest file first per `agents/SCHEDULER.md`. Eight of ten Pr
 | Dec 13 | Sun | Decommissioning is a project, not a ticket: the five checks before a circuit or device actually goes away | ideas-2026-10-18-business #4 | DONE · `decommissioning-is-a-project` |
 | Dec 16 | Wed | Your ticket system is a data set — what your categories reveal about your network is usually unflattering | ideas-2026-10-18-business #21 | DONE · `your-tickets-are-data` |
 | Dec 18 | Fri | Capacity planning is a procurement calendar now. Lead times, not bandwidth, decide when you can grow | ideas-2026-10-18-business #1 | DONE · `capacity-is-a-procurement-calendar` |
-| Dec 20 | Sun | At a site with no local IT, every design decision is a truck-roll decision priced in days | ideas-2026-10-18-business #5 | SHIP · `truck-roll-priced-in-days` |
-| Dec 23 | Wed | What does your network cost per site, per month? Most organizations can name the circuit bill and nothing else | ideas-2026-08-30 #4 | SHIP · `cost-per-site` |
+| Dec 20 | Sun | At a site with no local IT, every design decision is a truck-roll decision priced in days | ideas-2026-10-18-business #5 | DONE · `truck-roll-priced-in-days` |
+| Dec 23 | Wed | What does your network cost per site, per month? Most organizations can name the circuit bill and nothing else | ideas-2026-08-30 #4 | DONE · `cost-per-site` |
 
 **Swapped 2026-12-02, week of Dec 13.** Three planned ideas repeated published posts and were replaced: Dec 13 `ideas-2026-10-18-business #31` → `#4`, Dec 16 `ideas-2026-08-09 #5` → `ideas-2026-10-18-business #21`, Dec 17 `ideas-2026-07-08 #10` → `ideas-2026-10-18 #36`. Each retired idea is marked RETIRED in its file with the post it collides with. Dec 15 was written as a mechanism explainer rather than a war story, since no matching incident exists in `rules/VOICE.md`.
 

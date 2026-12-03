@@ -4,9 +4,9 @@ Every idea, newest first. The **slug** is how you reference a post ("make a caro
 
 | Date | Slug | Title / Thesis | Renders | Visual | Status |
 |------|------|----------------|---------|--------|--------|
-| 2026-12-23 | `cost-per-site` | Organizations know the circuit bill per site and nothing else; the rest sits in budgets that never meet, and decisions get made on the visible part | LI · FB · IG · X | carousel (10 png) + hero (16:9) | SHIP |
-| 2026-12-22 | `two-links-is-not-twice` | ECMP hashes per flow, so one flow gets one link, and two members at 60% have no redundancy; '2x capacity' is a budget sentence | LI · IG | hero (16:9 + 4:5) | SHIP |
-| 2026-12-20 | `truck-roll-priced-in-days` | At a site with no local IT a mistake costs a dispatch and days; design for hands that are not there | LI · FB · IG · X | carousel (10 png) + hero (16:9) | SHIP |
+| 2026-12-23 | `cost-per-site` | Organizations know the circuit bill per site and nothing else; the rest sits in budgets that never meet, and decisions get made on the visible part | LI · FB · IG · X | carousel (10 png) + hero (16:9) | PUBLISHED (sched Dec 23 4pm EST · Business — all four on MZS) |
+| 2026-12-22 | `two-links-is-not-twice` | ECMP hashes per flow, so one flow gets one link, and two members at 60% have no redundancy; '2x capacity' is a budget sentence | LI · IG | hero (16:9 + 4:5) | PUBLISHED (sched Dec 22 4pm EST · LI personal + IG) |
+| 2026-12-20 | `truck-roll-priced-in-days` | At a site with no local IT a mistake costs a dispatch and days; design for hands that are not there | LI · FB · IG · X | carousel (10 png) + hero (16:9) | PUBLISHED (sched Dec 20 4pm EST · Business — all four on MZS) |
 | 2026-12-19 | `rollback-crosses-a-line` | Most real changes contain a one-way step; a rollback plan that crosses it cannot be run, so find the point of no return and decide the after-this-point answer in review | LI · IG | hero (16:9 + 4:5) | PUBLISHED (sched Dec 19 4pm EST · LI personal + IG) |
 | 2026-12-18 | `capacity-is-a-procurement-calendar` | With long carrier, hardware and budget lead times, the binding constraint on growth is lead time, not bandwidth; plan to an order-by date | LI · FB · IG · X | carousel (10 png) + hero (16:9) | PUBLISHED (sched Dec 18 4pm EST · Business — all four on MZS) |
 | 2026-12-17 | `severity-only-goes-up` | Severity is set before impact is known and almost never lowered, so it inflates and stops being believed; restate it at a fixed review point | LI · IG | hero (16:9 + 4:5) | PUBLISHED (sched Dec 17 4pm EST · LI personal + IG) |
