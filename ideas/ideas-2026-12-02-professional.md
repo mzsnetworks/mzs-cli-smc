@@ -12,7 +12,7 @@ Pillars from `rules/VOICE.md`: **ENO** (Enterprise Network Ops) · **NA** (Netwo
 |---|--------|--------|-----------------------|-------------|------------|
 | 1 | ENO | Reframe | A spanning-tree root bridge is a decision — if you didn't make it, the oldest switch did | no | — |
 | 2 | ENO | How-to | Reading a routing table you didn't build: start with the default route and the prefixes nobody can explain | no | — |
-| 3 | ENO | Reframe | A VLAN is a shared-fate group, not an org chart | no | — |
+| 3 | ENO | Reframe | A VLAN is a shared-fate group, not an org chart | no | USED as the landing of `count-the-hosts-you-have` (Jan 7) |
 | 4 | ENO | Question | What's the oldest static route in your core, and what breaks if you remove it? | no | — |
 | 5 | ENO | Reframe | DNS is the network's most important application, and the network team doesn't own it | no | — |
 | 6 | NA | Contrarian | Templates should be boring — the logic belongs in the data, not the Jinja | no | — |
